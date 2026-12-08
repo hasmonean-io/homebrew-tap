@@ -1,0 +1,92 @@
+# stateofmind
+
+A small floating window for macOS that shows what Claude Code is up to: a live visualizer that moves with your sessions, plus how many tokens you've used today and what they would cost at API prices. It wears Windows Media Player-style skins, so you can dress it up however you like.
+
+<p>
+  <img src="images/state-of-mind.png" width="320" alt="State of Mind skin showing Constellations">
+  <img src="images/peace-of-mind.png" width="360" alt="Peace Of Mind skin showing Shimmer">
+</p>
+<p>
+  <img src="images/mindintosh.png" width="400" alt="MindIntosh skin showing Tunnel">
+  <img src="images/mindows-95.png" width="400" alt="Mindows 95 skin showing Plane">
+</p>
+
+Needs macOS 13 or later. Runs on Apple Silicon and Intel.
+
+## Install
+
+With Homebrew:
+
+```sh
+brew install hasmonean-io/tap/stateofmind
+stateofmind
+```
+
+Or without Homebrew:
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/hasmonean-io/homebrew-tap/main/install.sh | bash
+```
+
+The script puts the app in `/Applications` and opens it.
+
+## Connect it to Claude Code
+
+The first time it opens, click **Add to Claude**. Then restart any Claude Code sessions you already have running.
+
+This adds a few entries to `~/.claude/settings.json`: OpenTelemetry settings that point Claude Code at the app, and hooks that tell it when sessions start and end, prompts are sent and tools run. A backup of the file is saved next to it before anything changes. Your Claude Code data stays on your Mac: the app only listens on `127.0.0.1` (port 4318, or the next free one). The only times it goes online are to check GitHub for updates (Homebrew installs) and to check a license key with Gumroad when you enter one.
+
+To undo it, open **Connect › Connect to Claude Code** and click **Disconnect**. Your previous settings are put back.
+
+## Visualizations
+
+Switch with the **Visualizations** menu, ⌘1 to ⌘8, or by right-clicking the visualizer. ⌘0 turns it off.
+
+| | |
+|---|---|
+| **Ring Scope**, **Line Scope** | A phosphor trace for each working session. Effort adds harmonics, fast mode a shimmer. |
+| **Waterfall** | Activity scrolling by as a spectrogram. |
+| **Tunnel** | Fly through a tunnel shaped by your sessions. More sessions, faster flight. |
+| **Blob** | A sphere that grows spikes for each session and spins with the token flow. |
+| **Plane** *(Premium)* | A wireframe landscape: busy spells arrive as mountain ranges. |
+| **Constellations** *(Premium)* | Stars drift by and join into constellations as tokens flow. |
+| **Shimmer** *(Premium)* | Sweeps of light across a grid. Five busy sessions light up the whole screen. |
+
+## Skins
+
+The **Skins** menu has four built in: State of Mind, Peace Of Mind, MindIntosh and Mindows 95. Each has a usage panel with today's estimated cost, tokens, models and most-used tools: open it with the skin's own button, and close it again when you only want the visualizer.
+
+With Premium you can also load your own Windows Media Player skins (**Skins › Load Skin from .wmz**, ⌘O, or drop a `.wmz` on the window). The app keeps a copy so it stays in the list. None are included: skins you find online belong to their authors.
+
+The **estimated cost** is what your usage would cost at API prices, as reported by Claude Code. On a Pro or Max plan you aren't charged it.
+
+## Premium
+
+Premium unlocks loading your own skins and the Plane, Constellations and Shimmer visualizations. It's a one-time purchase:
+
+1. Choose **Premium › Buy Premium** and complete the purchase. Your license key arrives by email.
+2. Choose **Premium › Enter License Key** and paste it.
+
+A key works on up to 3 Macs. On a new Mac, enter the same key again.
+
+## Update
+
+If you installed with Homebrew, stateofmind checks once a day and offers to install updates for you, or choose **stateofmind › Check for Updates**. Otherwise run the install script again.
+
+## Uninstall
+
+Disconnect it from Claude Code first (see above), then:
+
+```sh
+brew uninstall stateofmind
+```
+
+or, if you used the script, drag **stateofmind** from Applications to the Trash. Your usage history and loaded skins live in `~/Library/Application Support/stateofmind`.
+
+## Help
+
+Something not working, or an idea? [Open an issue](https://github.com/hasmonean-io/homebrew-tap/issues).
+
+## Credits
+
+Windows Media Player is a trademark of Microsoft. This project isn't affiliated with Microsoft or Anthropic.
