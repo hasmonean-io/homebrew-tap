@@ -82,6 +82,13 @@ Premium unlocks loading your own skins and the Plane, Constellations and Shimmer
 
 A key works on up to 3 Macs. On a new Mac, enter the same key again.
 
+**Where to find skins.** Thousands of Windows Media Player skins were made in the 2000s, and many are still online:
+
+- [Windows Media Player Skins Collection](https://archive.org/details/windowsmediaplayerskinscollection) on the Internet Archive: 160+ skins, including most of Microsoft's own.
+- [WMP Goodies](https://sites.google.com/view/wmpgoodies/): a few hundred more.
+
+Download a `.wmz` file and load it with **Skins › Load Skin from .wmz**, or drop it on the window. Not every skin works perfectly: buttons are for show, and some skins lean on Windows Media Player features the app doesn't have.
+
 ## Update
 
 If you installed with Homebrew, stateofmind checks once a day and offers to install updates for you, or choose **stateofmind › Check for Updates**. Otherwise run the install script again.
