@@ -1,8 +1,8 @@
 class Stateofmind < Formula
   desc "Floating Claude Code visualizer in Windows Media Player-style skins"
   homepage "https://github.com/hasmonean-io/homebrew-tap"
-  url "https://github.com/hasmonean-io/homebrew-tap/releases/download/v0.1/StateOfMind.zip"
-  sha256 "237c54f2c857d43eb4a00a030e0cefc7a0b4442dc419effa5d437a764ceaf9c1"
+  url "https://github.com/hasmonean-io/homebrew-tap/releases/download/v1.0.0/StateOfMind.zip"
+  sha256 "b00a01bab2a1a8cedc9d0ef0c860b549b0e73c762282361b7826bb361353bfd4"
 
   depends_on macos: :ventura
 
