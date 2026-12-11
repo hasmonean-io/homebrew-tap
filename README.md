@@ -80,14 +80,14 @@ Premium unlocks loading your own skins and the Plane, Constellations and Shimmer
 1. Choose **Premium › Buy Premium** and complete the purchase. Your license key arrives by email.
 2. Choose **Premium › Enter License Key** and paste it.
 
-A key works on up to 3 Macs. On a new Mac, enter the same key again.
+On a new Mac, enter the same key again.
 
 **Where to find skins.** Plenty of Windows Media Player skins from the 2000s are still online:
 
 - [Windows Media Player Skins Collection](https://archive.org/details/windowsmediaplayerskinscollection) on the Internet Archive: 160+ skins, including most of Microsoft's own.
 - [WMP Goodies](https://sites.google.com/view/wmpgoodies/): over 250 skins.
 
-Download a `.wmz` file and load it with **Skins › Load Skin from .wmz**, or drop it on the window. Not every skin works perfectly: buttons are for show, and some skins lean on Windows Media Player features the app doesn't have.
+Download a `.wmz` file and load it with **Skins › Load Skin from .wmz**, or drop it on the window. If a skin doesn't work properly, [open an issue](https://github.com/hasmonean-io/homebrew-tap/issues/new) to ask for support.
 
 ## Update
 
