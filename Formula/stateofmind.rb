@@ -1,5 +1,5 @@
 class Stateofmind < Formula
-  desc "Floating Claude Code usage visualiser in the style of Windows Media Player skins"
+  desc "Floating Claude Code visualizer in Windows Media Player-style skins"
   homepage "https://github.com/hasmonean-io/homebrew-tap"
   url "https://github.com/hasmonean-io/homebrew-tap/releases/download/v0.1/StateOfMind.zip"
   version "0.1"

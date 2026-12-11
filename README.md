@@ -18,9 +18,13 @@ Needs macOS 13 or later. Runs on Apple Silicon and Intel.
 With Homebrew:
 
 ```sh
-brew install hasmonean-io/tap/stateofmind
+brew tap hasmonean-io/tap
+brew trust --formula hasmonean-io/tap/stateofmind
+brew install stateofmind
 stateofmind
 ```
+
+Homebrew 7 and later only install from other people's taps once you trust them, which is what the second line does. On older versions, skip it.
 
 Or without Homebrew:
 
