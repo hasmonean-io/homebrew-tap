@@ -65,6 +65,13 @@ The **Skins** menu has four built in: State of Mind, Peace Of Mind, MindIntosh a
 
 With Premium you can also load your own Windows Media Player skins (**Skins › Load Skin from .wmz**, ⌘O, or drop a `.wmz` on the window). The app keeps a copy so it stays in the list. None are included: skins you find online belong to their authors.
 
+<p>
+  <img src="images/9series-constellations.gif" width="346" alt="Windows Media Player 9 Series skin with Constellations">
+  <img src="images/headspace-waterfall.gif" width="342" alt="Headspace skin with Waterfall">
+</p>
+
+*Classic skins loaded with Premium: Windows Media Player 9 Series with Constellations, and Headspace with Waterfall. Both skins are Microsoft's and aren't included.*
+
 The **estimated cost** is what your usage would cost at API prices, as reported by Claude Code. On a Pro or Max plan you aren't charged it.
 
 ## Premium
@@ -96,4 +103,4 @@ Something not working, or an idea? [Open an issue](https://github.com/hasmonean-
 
 ## Credits
 
-Windows Media Player is a trademark of Microsoft. This project isn't affiliated with Microsoft or Anthropic.
+Windows Media Player and Windows are trademarks of Microsoft. The 9 Series and Headspace skins pictured are Microsoft's and are shown only to illustrate compatibility. This project isn't affiliated with Microsoft or Anthropic.
