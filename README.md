@@ -3,6 +3,9 @@
 A small floating window for macOS that shows what Claude Code is up to: a live visualizer that moves with your sessions, plus how many tokens you've used today and what they would cost at API prices. It wears Windows Media Player-style skins, so you can dress it up however you like.
 
 <p>
+  <img src="images/mindintosh-blob.gif" width="400" alt="MindIntosh skin with the Blob visualizer reacting to Claude Code">
+</p>
+<p>
   <img src="images/state-of-mind.png" width="320" alt="State of Mind skin showing Constellations">
   <img src="images/peace-of-mind.png" width="360" alt="Peace Of Mind skin showing Shimmer">
 </p>
