@@ -13,6 +13,12 @@ A small floating window for macOS that shows what Claude Code is up to: a live v
   <img src="images/mindintosh.png" width="400" alt="MindIntosh skin showing Tunnel">
   <img src="images/mindows-95.png" width="400" alt="Mindows 95 skin showing Plane">
 </p>
+<p>
+  <img src="images/9series-constellations.gif" width="346" alt="Windows Media Player 9 Series skin with Constellations">
+  <img src="images/headspace-waterfall.gif" width="342" alt="Headspace skin with Waterfall">
+</p>
+
+*Bottom row: classic skins loaded with Premium (Windows Media Player 9 Series and Headspace, which are Microsoft's and aren't included).*
 
 Needs macOS 13 or later. Runs on Apple Silicon and Intel.
 
@@ -64,13 +70,6 @@ Switch with the **Visualizations** menu, ⌘1 to ⌘8, or by right-clicking the 
 The **Skins** menu has four built in: State of Mind, Peace Of Mind, MindIntosh and Mindows 95. Each has a usage panel with today's estimated cost, tokens, models and most-used tools: open it with the skin's own button, and close it again when you only want the visualizer.
 
 With Premium you can also load your own Windows Media Player skins (**Skins › Load Skin from .wmz**, ⌘O, or drop a `.wmz` on the window). The app keeps a copy so it stays in the list. None are included: skins you find online belong to their authors.
-
-<p>
-  <img src="images/9series-constellations.gif" width="346" alt="Windows Media Player 9 Series skin with Constellations">
-  <img src="images/headspace-waterfall.gif" width="342" alt="Headspace skin with Waterfall">
-</p>
-
-*Classic skins loaded with Premium: Windows Media Player 9 Series with Constellations, and Headspace with Waterfall. Both skins are Microsoft's and aren't included.*
 
 The **estimated cost** is what your usage would cost at API prices, as reported by Claude Code. On a Pro or Max plan you aren't charged it.
 
